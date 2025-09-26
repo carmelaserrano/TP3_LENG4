@@ -8,6 +8,7 @@ function Navbar() {
       <div>
         <Link to="/" style={styles.link}>Home</Link>
         <Link to="/contacto" style={styles.link}>Contacto</Link>
+        <Link to="/servicios" style={styles.link}>Servicios</Link>
       </div>
     </nav>
   );
