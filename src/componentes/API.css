@@ -1,0 +1,46 @@
+.api-page {
+  text-align: center;
+  padding: 40px;
+  background: white;
+  min-height: 100vh;
+}
+
+.input-container input {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 250px;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.weather-card {
+  background: rgb(185, 242, 252);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.weather-card img {
+  width: 80px;
+  height: 80px;
+}
+
+.weather-card p {
+  font-size: 18px;
+  margin: 8px 0;
+}
+.img-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.img-abajo {
+  width: 70%;
+  max-width: 600px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}

@@ -4,7 +4,7 @@ import Navbar from './componentes/NavBar.jsx';
 import Home from './paginas/Home.jsx';
 import Contacto from './paginas/Contacto.jsx';
 import Servicios from './paginas/Servicios.jsx';
-
+import API from './paginas/API.jsx';
 function App() {
   return (
     <BrowserRouter>
@@ -13,6 +13,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/contacto" element={<Contacto />} />
         <Route path="/servicios" element={<Servicios />} />
+        <Route path="/api" element={<API />} />
       </Routes>
     </BrowserRouter>
   );
